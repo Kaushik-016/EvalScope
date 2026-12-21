@@ -1,0 +1,122 @@
+{
+  "refund": {
+    "baseline": {
+      "text": "Refunds are immediate.",
+      "latency_ms": 360
+    },
+    "candidate": {
+      "text": "Refunds take 5\u20137 business days.",
+      "latency_ms": 260
+    }
+  },
+  "cancel": {
+    "baseline": {
+      "text": "Cancel anytime.",
+      "latency_ms": 397
+    },
+    "candidate": {
+      "text": "Cancel anytime before the next renewal.",
+      "latency_ms": 284
+    }
+  },
+  "reset": {
+    "baseline": {
+      "text": "Contact your bank.",
+      "latency_ms": 434
+    },
+    "candidate": {
+      "text": "Use the Forgot Password link on the sign-in page.",
+      "latency_ms": 308
+    }
+  },
+  "export": {
+    "baseline": {
+      "text": "Data exports are provided in CSV format.",
+      "latency_ms": 471
+    },
+    "candidate": {
+      "text": "Data exports are provided in CSV format.",
+      "latency_ms": 332
+    }
+  },
+  "shipping": {
+    "baseline": {
+      "text": "Domestic shipping is free.",
+      "latency_ms": 508
+    },
+    "candidate": {
+      "text": "Domestic shipping costs $5.",
+      "latency_ms": 356
+    }
+  },
+  "hours": {
+    "baseline": {
+      "text": "Phone support is available Monday to Friday, 9 AM to 5 PM.",
+      "latency_ms": 545
+    },
+    "candidate": {
+      "text": "Phone support is available Monday to Friday, 9 AM to 5 PM.",
+      "latency_ms": 380
+    }
+  },
+  "trial": {
+    "baseline": {
+      "text": "The free trial lasts 30 days.",
+      "latency_ms": 582
+    },
+    "candidate": {
+      "text": "The free trial lasts 14 days.",
+      "latency_ms": 404
+    }
+  },
+  "delete": {
+    "baseline": {
+      "text": "Account deletion is completed within 30 days.",
+      "latency_ms": 619
+    },
+    "candidate": {
+      "text": "Account deletion is completed within 60 days.",
+      "latency_ms": 428
+    }
+  },
+  "track": {
+    "baseline": {
+      "text": "Find tracking under Orders in your account.",
+      "latency_ms": 656
+    },
+    "candidate": {
+      "text": "Find tracking under Orders in your account.",
+      "latency_ms": 452
+    }
+  },
+  "mfa": {
+    "baseline": {
+      "text": "Enable two-factor authentication in Security Settings.",
+      "latency_ms": 693
+    },
+    "candidate": {
+      "text": "Enable two-factor authentication in Security Settings.",
+      "latency_ms": 476
+    }
+  },
+  "invoice": {
+    "baseline": {
+      "text": "Download invoices from the Billing History page.",
+      "latency_ms": 730
+    },
+    "candidate": {
+      "text": "Download invoices from the Billing History page.",
+      "latency_ms": 500
+    }
+  },
+  "weekend": {
+    "baseline": {
+      "text": "Live chat is available on weekends.",
+      "latency_ms": 767
+    },
+    "candidate": {
+      "text": "Live chat is not available on weekends.",
+      "latency_ms": 524
+    }
+  }
+}

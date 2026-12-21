@@ -1,0 +1,23 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_compatible_failure_redacts_detail (test_platform.AdapterTests.test_compatible_failure_redacts_detail) ... ok
+test_compatible_wire_format (test_platform.AdapterTests.test_compatible_wire_format) ... ok
+test_auth (test_platform.ApiTests.test_auth) ... ok
+test_baseline_candidate_and_regression (test_platform.ApiTests.test_baseline_candidate_and_regression) ... ok
+test_dataset_import_and_validation (test_platform.ApiTests.test_dataset_import_and_validation) ... ok
+test_external_ingestion (test_platform.ApiTests.test_external_ingestion) ... ok
+test_health_and_frontend (test_platform.ApiTests.test_health_and_frontend) ... ok
+test_invalid_and_missing (test_platform.ApiTests.test_invalid_and_missing) ... ok
+test_live_adapter_mock (test_platform.ApiTests.test_live_adapter_mock) ... ok
+test_provider_failure_is_recorded (test_platform.ApiTests.test_provider_failure_is_recorded) ... ok
+test_seed_only_once (test_platform.ApiTests.test_seed_only_once) ... ok
+test_threshold_mismatch (test_platform.ApiTests.test_threshold_mismatch) ... ok
+test_aggregate_unknown (test_platform.MetricsTests.test_aggregate_unknown) ... ok
+test_f1 (test_platform.MetricsTests.test_f1) ... ok
+test_percentile (test_platform.MetricsTests.test_percentile) ... ok
+test_score (test_platform.MetricsTests.test_score) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.303s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "name": "Sample FAQ benchmark",
+  "description": "Synthetic examples for importing custom datasets",
+  "cases": [
+    {
+      "id": "faq-1",
+      "question": "How long is the warranty?",
+      "reference": "The warranty lasts 12 months.",
+      "context": "All eligible products include a 12-month warranty.",
+      "required": ["12", "months"],
+      "category": "warranty"
+    }
+  ]
+}

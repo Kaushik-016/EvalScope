@@ -1,0 +1,17 @@
+services:
+  evalscope:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      EVAL_API_KEY: ${EVAL_API_KEY:-}
+      EVAL_SEED_DEMO: ${EVAL_SEED_DEMO:-1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_ENDPOINT: ${LLM_ENDPOINT:-https://api.openai.com/v1/chat/completions}
+      INPUT_USD_PER_MILLION: ${INPUT_USD_PER_MILLION:-}
+      OUTPUT_USD_PER_MILLION: ${OUTPUT_USD_PER_MILLION:-}
+    volumes:
+      - evalscope-data:/app/data
+volumes:
+  evalscope-data:

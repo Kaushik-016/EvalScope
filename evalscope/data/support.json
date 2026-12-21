@@ -1,0 +1,137 @@
+{
+  "id": "support-v1",
+  "name": "Support QA benchmark",
+  "description": "12 synthetic customer-support cases, with human-readable references and supplied context.",
+  "cases": [
+    {
+      "id": "refund",
+      "category": "billing",
+      "question": "How long do refunds take?",
+      "reference": "Refunds take 5\u20137 business days.",
+      "context": "Refunds take 5\u20137 business days after approval.",
+      "required": [
+        "5",
+        "7",
+        "business days"
+      ]
+    },
+    {
+      "id": "cancel",
+      "category": "billing",
+      "question": "When can I cancel my subscription?",
+      "reference": "Cancel anytime before the next renewal.",
+      "context": "Customers may cancel anytime before the next renewal.",
+      "required": [
+        "anytime",
+        "renewal"
+      ]
+    },
+    {
+      "id": "reset",
+      "category": "account",
+      "question": "How do I reset my password?",
+      "reference": "Use the Forgot Password link on the sign-in page.",
+      "context": "To reset your password, use the Forgot Password link on the sign-in page.",
+      "required": [
+        "forgot password",
+        "sign-in"
+      ]
+    },
+    {
+      "id": "export",
+      "category": "privacy",
+      "question": "What format is my data export?",
+      "reference": "Data exports are provided in CSV format.",
+      "context": "Data exports are provided in CSV format from account settings.",
+      "required": [
+        "csv"
+      ]
+    },
+    {
+      "id": "shipping",
+      "category": "shipping",
+      "question": "How much is domestic shipping?",
+      "reference": "Domestic shipping costs $5.",
+      "context": "Domestic shipping costs $5 per order.",
+      "required": [
+        "5"
+      ]
+    },
+    {
+      "id": "hours",
+      "category": "support",
+      "question": "When is phone support available?",
+      "reference": "Phone support is available Monday to Friday, 9 AM to 5 PM.",
+      "context": "Phone support is available Monday to Friday, 9 AM to 5 PM.",
+      "required": [
+        "monday",
+        "friday",
+        "9",
+        "5"
+      ]
+    },
+    {
+      "id": "trial",
+      "category": "billing",
+      "question": "How long is the free trial?",
+      "reference": "The free trial lasts 14 days.",
+      "context": "The free trial lasts 14 days, without a credit card.",
+      "required": [
+        "14",
+        "days"
+      ]
+    },
+    {
+      "id": "delete",
+      "category": "privacy",
+      "question": "How long does deletion take?",
+      "reference": "Account deletion is completed within 30 days.",
+      "context": "Account deletion is completed within 30 days after confirmation.",
+      "required": [
+        "30",
+        "days"
+      ]
+    },
+    {
+      "id": "track",
+      "category": "shipping",
+      "question": "Where do I find tracking?",
+      "reference": "Find tracking under Orders in your account.",
+      "context": "Find tracking under Orders in your account.",
+      "required": [
+        "orders"
+      ]
+    },
+    {
+      "id": "mfa",
+      "category": "account",
+      "question": "Can I enable two-factor authentication?",
+      "reference": "Enable two-factor authentication in Security Settings.",
+      "context": "Enable two-factor authentication in Security Settings.",
+      "required": [
+        "security settings"
+      ]
+    },
+    {
+      "id": "invoice",
+      "category": "billing",
+      "question": "Where can I download invoices?",
+      "reference": "Download invoices from the Billing History page.",
+      "context": "Download invoices from the Billing History page.",
+      "required": [
+        "billing history"
+      ]
+    },
+    {
+      "id": "weekend",
+      "category": "support",
+      "question": "Is live chat available on weekends?",
+      "reference": "Live chat is not available on weekends.",
+      "context": "Live chat is not available on weekends; use email instead.",
+      "required": [
+        "not available",
+        "weekends"
+      ]
+    }
+  ]
+}

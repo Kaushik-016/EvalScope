@@ -1,0 +1,64 @@
+INFO:     Started server process [67]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:56941 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57764 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57770 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57778 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57792 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57800 - "GET /api/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57802 - "GET /api/observability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57808 - "POST /api/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57824 - "POST /api/runs HTTP/1.1" 201 Created
+{
+  "baseline": {
+    "count": 12,
+    "success_rate": 1.0,
+    "pass_rate": 0.5,
+    "mean_quality": 0.7112535612535612,
+    "exact_match": 0.5,
+    "token_f1": 0.7482193732193733,
+    "keyword_coverage": 0.625,
+    "context_overlap": 0.8305555555555556,
+    "p95_latency_ms": 767,
+    "total_cost_usd": null,
+    "known_cost_count": 0,
+    "total_input_tokens": 282,
+    "total_output_tokens": 71
+  },
+  "candidate": {
+    "count": 12,
+    "success_rate": 1.0,
+    "pass_rate": 0.9166666666666666,
+    "mean_quality": 0.9791666666666666,
+    "exact_match": 0.9166666666666666,
+    "token_f1": 0.9880952380952381,
+    "keyword_coverage": 0.9583333333333334,
+    "context_overlap": 0.9861111111111112,
+    "p95_latency_ms": 524,
+    "total_cost_usd": null,
+    "known_cost_count": 0,
+    "total_input_tokens": 282,
+    "total_output_tokens": 86
+  },
+  "comparison": {
+    "baseline_id": "5b038e9c-cd9c-4d27-838d-42217b83c7ee",
+    "candidate_id": "8e9f0616-f8e1-4786-b7ce-7e1173472071",
+    "delta": {
+      "pass_rate": 0.41666666666666663,
+      "mean_quality": 0.2679131054131054,
+      "p95_latency_ms": -243,
+      "total_cost_usd": null
+    },
+    "max_pass_drop": 0.05,
+    "gate_passed": true
+  }
+}
+INFO:     127.0.0.1:57830 - "POST /api/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57832 - "POST /api/runs HTTP/1.1" 201 Created
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [67]
+HTTP smoke passed; regression CLI returns 0 on improvement and 1 on regression.
