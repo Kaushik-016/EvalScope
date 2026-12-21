@@ -221,3 +221,18 @@ semantic correctness.
 
 ![Trace Explorer](docs/traces.png)
 
+
+## Application Screenshots
+
+### Evaluation Dashboard
+
+![Dashboard](docs/dashboard.png)
+
+### Live LLM Evaluation
+
+![Evaluation](docs/evaluation.png)
+
+### Trace Explorer
+
+![Trace Explorer](docs/traces.png)
+
