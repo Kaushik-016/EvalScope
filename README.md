@@ -206,3 +206,18 @@ These results represent a small benchmark experiment,
 not general LLM accuracy or production-scale performance.
 Cost values are estimates. Lexical metrics do not prove
 semantic correctness.
+
+## Application Screenshots
+
+### Evaluation Dashboard
+
+![Dashboard](docs/dashboard.png)
+
+### Live LLM Evaluation
+
+![Evaluation](docs/evaluation.png)
+
+### Trace Explorer
+
+![Trace Explorer](docs/traces.png)
+
